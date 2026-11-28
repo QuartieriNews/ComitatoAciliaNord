@@ -1,5 +1,11 @@
 {
-  "saltati": {},
+  "saltati": {
+    "1159415379977211": {
+      "motivo": "uguale a 2026-11-25-giornata-internazionale-per-l-eliminazione-della-3",
+      "data": "2026-11-28T08:24:38.000Z",
+      "versione": "db125c49fb86"
+    }
+  },
   "inizio": "2026-10-06T08:55:49.545Z",
-  "ultimaLettura": "2026-11-27T16:54:39.178Z"
+  "ultimaLettura": "2026-11-28T15:45:41.511Z"
 }
