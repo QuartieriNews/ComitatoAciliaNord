@@ -137,17 +137,18 @@ const volti: (string | null)[] = [...fotoDirettivo, ...Array(VOLTI).fill(null)].
   <div class="contenitore">
     <h2>Grazie a chi ci sostiene</h2>
     <ul class="loghi">
-      {sostenitori.map((s) => (
-        <li>
-          {s.link ? (
-            <a href={s.link}>
-              <img src={s.logo} alt={s.nome} width="420" height="420" loading="lazy" />
-            </a>
-          ) : (
-            <img src={s.logo} alt={s.nome} width="420" height="420" loading="lazy" />
-          )}
-        </li>
-      ))}
+      {sostenitori.map((s) => {
+        // il logo, oppure il riquadro con il nome e la via per chi un logo non ce l'ha
+        const segno = s.logo ? (
+          <img src={s.logo} alt={s.nome} width="420" height="420" loading="lazy" />
+        ) : (
+          <span class="logo-scritto">
+            <span class="logo-nome">{s.nome}</span>
+            {s.indirizzo && <span class="logo-via">{s.indirizzo}</span>}
+          </span>
+        );
+        return <li>{s.link ? <a href={s.link}>{segno}</a> : segno}</li>;
+      })}
     </ul>
   </div>
 </section>
@@ -310,7 +311,43 @@ const volti: (string | null)[] = [...fotoDirettivo, ...Array(VOLTI).fill(null)].
     box-shadow: 0 0 0 1px var(--linea);
   }
 
-  .loghi a:hover img {
+  /* Chi non ha un logo: un riquadro color carta, grande come i loghi, con il nome e la via */
+  .logo-scritto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    box-sizing: border-box;
+    width: 8.5rem;
+    height: 8.5rem;
+    padding: 0.8rem;
+    border-radius: 14px;
+    background: var(--carta-b);
+    box-shadow: 0 0 0 1px var(--linea);
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  .logo-nome {
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--inchiostro);
+  }
+
+  .logo-via {
+    font-size: 0.72rem;
+    line-height: 1.3;
+    color: var(--tenue);
+  }
+
+  .loghi a {
+    text-decoration: none;
+  }
+
+  .loghi a:hover img,
+  .loghi a:hover .logo-scritto {
     box-shadow:
       0 0 0 1px var(--linea),
       0 8px 20px rgb(29 37 48 / 0.15);

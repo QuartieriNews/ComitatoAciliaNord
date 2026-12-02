@@ -73,12 +73,19 @@ export const donazioni = {
   whatsapp: '338 851 8023',
 };
 
-// Chi sostiene il comitato: logo in public/sostenitori/ e sito, quando c'è.
-export const sostenitori: { nome: string; logo: string; link?: string }[] = [
+// Chi sostiene il comitato: logo in public/sostenitori/ e sito, quando c'è. Chi non ha un logo
+// ha un riquadro con il nome e la via (indirizzo); il link può portare alla sua scheda su Google Maps.
+export const sostenitori: { nome: string; logo?: string; indirizzo?: string; link?: string }[] = [
   { nome: 'Rotostampa', logo: '/sostenitori/rotostampa.webp', link: 'https://rotostampa.com/' },
   { nome: 'Todis', logo: '/sostenitori/todis.webp' },
   { nome: 'Per dirsi ciao', logo: '/sostenitori/per-dirsi-ciao.webp' },
   { nome: 'Serra Madre', logo: '/sostenitori/serra-madre.webp', link: 'http://www.serramadre.it/' },
+  {
+    nome: 'Di tutto di più',
+    // spazi unificatori ( ): nel riquadro «da Mazzara 6» resta sulla seconda riga, unito
+    indirizzo: 'Via Pietro da Mazzara 6',
+    link: 'https://www.google.com/maps/search/?api=1&query=Di%20tutto%20di%20pi%C3%B9&query_place_id=ChIJXer8DILzJRMRfmHrmtrAJ1Y',
+  },
 ];
 
 export const linkUtili = [
