@@ -1,5 +1,31 @@
 {
-  "saltati": {},
+  "saltati": {
+    "1166720312580051": {
+      "motivo": "uguale a 2026-12-02-natale-di-quartiere",
+      "data": "2026-12-05T06:58:37.000Z",
+      "versione": "d3749a02f3c4"
+    },
+    "1166721255913290": {
+      "motivo": "uguale a 2026-12-03-acilia-nord-il-poggio-donne-al",
+      "data": "2026-12-05T07:00:09.000Z",
+      "versione": "45072aa9898a"
+    },
+    "1166722435913172": {
+      "motivo": "uguale a 2026-11-29-acilia-teatro-parrocchia-di-san-leonardo",
+      "data": "2026-12-05T07:01:48.000Z",
+      "versione": "7f78d80d4b29"
+    },
+    "1167028685882547": {
+      "motivo": "uguale a 2026-12-05-natale-nel-quartiere-8-dicembre",
+      "data": "2026-12-05T13:23:08.000Z",
+      "versione": "2d82b4b3da61"
+    },
+    "1167029212549161": {
+      "motivo": "uguale a 2026-12-02-natale-di-quartiere",
+      "data": "2026-12-05T13:23:35.000Z",
+      "versione": "db130432e173"
+    }
+  },
   "inizio": "2026-10-06T08:55:49.545Z",
-  "ultimaLettura": "2026-12-04T08:46:19.750Z"
+  "ultimaLettura": "2026-12-05T15:51:53.671Z"
 }
