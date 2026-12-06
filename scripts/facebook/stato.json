@@ -24,8 +24,18 @@
       "motivo": "uguale a 2026-12-02-natale-di-quartiere",
       "data": "2026-12-05T13:23:35.000Z",
       "versione": "db130432e173"
+    },
+    "1167461865839229": {
+      "motivo": "uguale a 2026-12-05-natale-nel-quartiere-8-dicembre",
+      "data": "2026-12-05T21:49:09.000Z",
+      "versione": "472f9129e521"
+    },
+    "1167462429172506": {
+      "motivo": "uguale a 2026-11-29-acilia-teatro-parrocchia-di-san-leonardo",
+      "data": "2026-12-05T21:49:59.000Z",
+      "versione": "b7ec6e40f977"
     }
   },
   "inizio": "2026-10-06T08:55:49.545Z",
-  "ultimaLettura": "2026-12-05T15:51:53.671Z"
+  "ultimaLettura": "2026-12-06T00:26:25.462Z"
 }
