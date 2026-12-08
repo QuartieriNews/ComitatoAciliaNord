@@ -1,21 +1,16 @@
 {
   "saltati": {
-    "1169209702331112": {
+    "1170197075565708": {
       "motivo": "uguale a 2026-12-05-natale-nel-quartiere-8-dicembre",
-      "data": "2026-12-07T11:25:06.000Z",
-      "versione": "18b208c3cfb4"
+      "data": "2026-12-08T08:14:44.000Z",
+      "versione": "44b241cfb522"
     },
-    "1169210792331003": {
-      "motivo": "uguale a 2026-12-06-acilia-teatro-parrocchia-di-san-leonardo",
-      "data": "2026-12-07T11:26:12.000Z",
-      "versione": "0afb3dcfa6c7"
-    },
-    "1169579772294105": {
-      "motivo": "uguale a 2026-12-05-natale-nel-quartiere-8-dicembre",
-      "data": "2026-12-07T17:55:31.000Z",
-      "versione": "38e92731c097"
+    "1170329952219087": {
+      "motivo": "senza un testo nostro",
+      "data": "2026-12-08T10:57:00.000Z",
+      "versione": "b4a32398baad"
     }
   },
   "inizio": "2026-10-06T08:55:49.545Z",
-  "ultimaLettura": "2026-12-07T20:03:33.360Z"
+  "ultimaLettura": "2026-12-08T21:30:47.439Z"
 }
