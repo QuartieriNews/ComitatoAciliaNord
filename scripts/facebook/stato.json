@@ -1,11 +1,21 @@
 {
   "saltati": {
-    "1171616372090445": {
+    "1173450408573708": {
       "motivo": "uguale a 2026-12-06-acilia-teatro-parrocchia-di-san-leonardo",
-      "data": "2026-12-09T13:38:27.000Z",
-      "versione": "a902adbecec8"
+      "data": "2026-12-11T06:44:43.000Z",
+      "versione": "0c267bc647fe"
+    },
+    "1173450755240340": {
+      "motivo": "uguale a 2026-12-09-acilia-nord-piazza-capelvenere",
+      "data": "2026-12-11T06:45:07.000Z",
+      "versione": "33773106a5c0"
+    },
+    "1173455321906550": {
+      "motivo": "uguale a 2026-12-05-amailtuoquartiere",
+      "data": "2026-12-11T06:51:36.000Z",
+      "versione": "e86758fcb0f6"
     }
   },
   "inizio": "2026-10-06T08:55:49.545Z",
-  "ultimaLettura": "2026-12-09T21:31:53.392Z"
+  "ultimaLettura": "2026-12-11T23:50:44.118Z"
 }
