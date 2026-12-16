@@ -1,5 +1,21 @@
 {
-  "saltati": {},
+  "saltati": {
+    "1179095161342566": {
+      "motivo": "uguale a 2026-12-15-laboratorio-natalizio",
+      "data": "2026-12-16T12:49:56.000Z",
+      "versione": "e35a06c5a579"
+    },
+    "1179095648009184": {
+      "motivo": "uguale a 2026-12-15-amailtuoquartiere-prossimo-appuntamento-di-questo-fine",
+      "data": "2026-12-16T12:50:21.000Z",
+      "versione": "616ea5185903"
+    },
+    "1179096274675788": {
+      "motivo": "uguale a 2026-12-11-acilia-nord-piazza-capelvenere",
+      "data": "2026-12-16T12:50:53.000Z",
+      "versione": "70631de28b71"
+    }
+  },
   "inizio": "2026-10-06T08:55:49.545Z",
-  "ultimaLettura": "2026-12-16T02:31:43.998Z"
+  "ultimaLettura": "2026-12-16T17:28:23.583Z"
 }
