@@ -1,26 +1,5 @@
 {
-  "saltati": {
-    "1175660368352712": {
-      "motivo": "uguale a 2026-12-06-acilia-teatro-parrocchia-di-san-leonardo",
-      "data": "2026-12-13T07:22:44.000Z",
-      "versione": "9884be67b6d1"
-    },
-    "1175661085019307": {
-      "motivo": "uguale a 2026-12-09-acilia-nord-piazza-capelvenere",
-      "data": "2026-12-13T07:23:55.000Z",
-      "versione": "d1197420bda7"
-    },
-    "1175661661685916": {
-      "motivo": "uguale a 2026-12-11-acilia-nord-piazza-capelvenere",
-      "data": "2026-12-13T07:24:37.000Z",
-      "versione": "70631de28b71"
-    },
-    "1175668135018602": {
-      "motivo": "uguale a 2026-12-08-natale-nel-quartiere-8-dicembre",
-      "data": "2026-12-13T07:33:19.000Z",
-      "versione": "fb70c90682f6"
-    }
-  },
+  "saltati": {},
   "inizio": "2026-10-06T08:55:49.545Z",
-  "ultimaLettura": "2026-12-13T22:04:34.736Z"
+  "ultimaLettura": "2026-12-16T02:31:43.998Z"
 }
