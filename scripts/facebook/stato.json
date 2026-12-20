@@ -1,36 +1,5 @@
 {
-  "saltati": {
-    "1181596814425734": {
-      "motivo": "uguale a 2026-12-15-amailtuoquartiere-prossimo-appuntamento-di-questo-fine",
-      "data": "2026-12-18T21:37:44.000Z",
-      "versione": "1c9e03d0315b"
-    },
-    "1181597161092366": {
-      "motivo": "uguale a 2026-12-15-laboratorio-natalizio",
-      "data": "2026-12-18T21:38:14.000Z",
-      "versione": "e02ce5db87af"
-    },
-    "1182015337717215": {
-      "motivo": "uguale a 2026-12-15-laboratorio-natalizio",
-      "data": "2026-12-19T08:35:56.000Z",
-      "versione": "2533a644b1ff"
-    },
-    "1182016097717139": {
-      "motivo": "uguale a 2026-12-15-amailtuoquartiere-prossimo-appuntamento-di-questo-fine",
-      "data": "2026-12-19T08:37:02.000Z",
-      "versione": "a3284bb8712a"
-    },
-    "1182017074383708": {
-      "motivo": "uguale a 2026-12-13-violenza-sulle-donne-cosa-fare",
-      "data": "2026-12-19T08:38:28.000Z",
-      "versione": "80a6d584c105"
-    },
-    "1182018547716894": {
-      "motivo": "uguale a 2026-12-15-incontriamoci-in-sede-oggi-martedi-pomeriggio",
-      "data": "2026-12-19T08:40:53.000Z",
-      "versione": "894a541a6fbf"
-    }
-  },
+  "saltati": {},
   "inizio": "2026-10-06T08:55:49.545Z",
-  "ultimaLettura": "2026-12-19T12:38:58.101Z"
+  "ultimaLettura": "2026-12-20T12:44:47.388Z"
 }
