@@ -1,5 +1,16 @@
 {
-  "saltati": {},
+  "saltati": {
+    "1188872050364877": {
+      "motivo": "senza un testo nostro",
+      "data": "2026-12-25T20:10:13.000Z",
+      "versione": "3eb416223e9e"
+    },
+    "1188875347031214": {
+      "motivo": "senza un testo nostro",
+      "data": "2026-12-25T20:15:40.000Z",
+      "versione": "3eb416223e9e"
+    }
+  },
   "inizio": "2026-10-06T08:55:49.545Z",
-  "ultimaLettura": "2026-12-25T14:11:12.670Z"
+  "ultimaLettura": "2026-12-25T20:45:30.031Z"
 }
