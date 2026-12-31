@@ -1,16 +1,21 @@
 {
   "saltati": {
-    "1193456019906480": {
-      "motivo": "uguale a 2026-12-24-acilia-nord",
-      "data": "2026-12-30T08:45:44.000Z",
-      "versione": "35d8d529058a"
+    "1194810663104349": {
+      "motivo": "uguale a 2026-12-30-acilia-nord-2",
+      "data": "2026-12-31T14:41:21.000Z",
+      "versione": "68b19354d621"
     },
-    "1193636206555128": {
-      "motivo": "senza un testo nostro",
-      "data": "2026-12-30T12:45:11.000Z",
-      "versione": "3eb416223e9e"
+    "1194811496437599": {
+      "motivo": "uguale a 2026-12-30-capodarte-ad-acilia-1-gennaio-2027",
+      "data": "2026-12-31T14:42:11.000Z",
+      "versione": "c1396fb576ff"
+    },
+    "1194813923104023": {
+      "motivo": "uguale a 2026-12-30-acilia-nord-e-ama",
+      "data": "2026-12-31T14:44:10.000Z",
+      "versione": "f6302351e387"
     }
   },
   "inizio": "2026-10-06T08:55:49.545Z",
-  "ultimaLettura": "2026-12-30T21:34:34.310Z"
+  "ultimaLettura": "2026-12-31T14:49:21.811Z"
 }
