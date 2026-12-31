@@ -3,7 +3,7 @@
     "1194810663104349": {
       "motivo": "uguale a 2026-12-30-acilia-nord-2",
       "data": "2026-12-31T14:41:21.000Z",
-      "versione": "68b19354d621"
+      "versione": "763a931fcde5"
     },
     "1194811496437599": {
       "motivo": "uguale a 2026-12-30-capodarte-ad-acilia-1-gennaio-2027",
@@ -13,9 +13,14 @@
     "1194813923104023": {
       "motivo": "uguale a 2026-12-30-acilia-nord-e-ama",
       "data": "2026-12-31T14:44:10.000Z",
-      "versione": "f6302351e387"
+      "versione": "05db005c2f98"
+    },
+    "1194822203103195": {
+      "motivo": "uguale a 2026-12-30-acilia-nord-e-ceppaie",
+      "data": "2026-12-31T14:49:26.000Z",
+      "versione": "e595640f6c95"
     }
   },
   "inizio": "2026-10-06T08:55:49.545Z",
-  "ultimaLettura": "2026-12-31T14:49:21.811Z"
+  "ultimaLettura": "2026-12-31T21:29:14.870Z"
 }
